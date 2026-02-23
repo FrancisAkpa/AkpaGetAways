@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #333;
+      padding: 15px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    /* Contact Header */
+    .contact-header {
+      padding: 60px 20px;
+      background: #374d48;
+      color: white;
+    }
+
+    .contact-header h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    /* Contact Container */
+    .contact-container {
+      max-width: 900px;
+      margin: 40px auto;
+      background-color: #f2f2f2;
+      padding: 30px;
+      border-radius: 8px;
+      text-align: left;
+    }
+
+    .contact-container h2 {
+      margin-top: 0;
+    }
+
+    /* Form Styles */
+    input[type=text], select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      margin-top: 6px;
+      margin-bottom: 16px;
+      box-sizing: border-box;
+    }
+
+    input[type=submit] {
+      background-color: #04AA6D;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    input[type=submit]:hover {
+      background-color: #45a049;
+    }
+
+    /* Optional Image Section */
+    .contact-image {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .contact-image img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/AKPA%20GETAWAYS%20TEST.html">Home</a>
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/services.html">Services</a>
+    <a href="file:///C:/Users/betia/OneDrive/Documents/Website/about.html">About</a>
+  </div>
+
+  <!-- Header -->
+  <div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>Swing by for a cup of coffee, or leave us a message.</p>
+  </div>
+
+  <!-- Contact Content -->
+  <div class="contact-container">
+
+    <div class="contact-image">
+      <!-- Replace with your own image -->
+      <img src="https://via.placeholder.com/800x200" alt="Contact us">
+    </div>
+
+    <form action="/action_page.php">
+      <label for="fname">First Name</label>
+      <input type="text" id="fname" name="firstname" placeholder="Your name..">
+
+      <label for="lname">Last Name</label>
+      <input type="text" id="lname" name="lastname" placeholder="Your last name..">
+
+      <label for="country">Country</label>
+      <select id="country" name="country">
+        <option value="australia">Australia</option>
+        <option value="canada">Canada</option>
+        <option value="usa">USA</option>
+      </select>
+
+      <label for="subject">Subject</label>
+      <textarea id="subject" name="subject" placeholder="Write something.." style="height:170px"></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+
+</body>
+</html>
